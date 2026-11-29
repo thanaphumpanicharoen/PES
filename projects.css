@@ -249,8 +249,8 @@
     text-align: center;
 
     background:
-        linear-gradient(rgba(4, 19, 38, 0.92), rgba(4, 19, 38, 0.92)),
-        url('images/projects/projects-bg.png')
+        linear-gradient(rgba(4, 19, 38, 0.92), rgba(4, 19, 38, 0.60)),
+        url('images/projects/bgpro.png')
         center / cover no-repeat;
 }
 
