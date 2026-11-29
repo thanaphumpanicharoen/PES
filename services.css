@@ -226,6 +226,7 @@
 }
 
 
+
 /* =================================
    RESPONSIVE
 ================================= */
@@ -252,11 +253,21 @@
 }
 
 
+/* TABLET & MOBILE */
+
 @media (max-width: 768px) {
 
     .services-hero {
-        min-height: 350px;
+        height: 400px;
+        min-height: 400px;
         padding: 0 7%;
+
+        background-position: center center;
+        background-size: cover;
+    }
+
+    .services-hero-content {
+        padding-top: 65px;
     }
 
     .services-hero-content h1 {
@@ -299,6 +310,8 @@
 
 }
 
+
+/* SMALL MOBILE */
 
 @media (max-width: 480px) {
 
