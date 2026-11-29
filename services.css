@@ -3,12 +3,18 @@
    SERVICES FONT
 ================================= */
 
-.services-hero-content,
-.services-list {
+/* Hero Font - Match About Page */
+.services-hero-content span,
+.services-hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.services-hero-content p {
     font-family: 'Kanit', sans-serif;
 }
 
-.services-hero-content *,
+/* Services Content Font */
+.services-list,
 .services-list * {
     font-family: 'Kanit', sans-serif;
 }
