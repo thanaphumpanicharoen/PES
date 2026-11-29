@@ -1,36 +1,73 @@
+
+// ================================
+// NAVBAR
+// ================================
+
 const navbar = document.getElementById('navbar');
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
 
-// Navbar background
+// Navbar scroll effect
 function updateNavbar() {
-    if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-    } else {
-        navbar.classList.remove('scrolled');
-    }
+    if (!navbar) return;
+
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
 }
 
 window.addEventListener('scroll', updateNavbar);
 updateNavbar();
 
-// Mobile menu
-menuToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
 
-    menuToggle.textContent =
-        navLinks.classList.contains('active') ? '✕' : '☰';
-});
+// ================================
+// MOBILE BURGER MENU
+// ================================
 
-// Close mobile menu
-document.querySelectorAll('.nav-links a').forEach(link => {
-    link.addEventListener('click', () => {
-        navLinks.classList.remove('active');
-        menuToggle.textContent = '☰';
+if (menuToggle && navLinks) {
+
+    menuToggle.addEventListener('click', () => {
+        const isActive = navLinks.classList.toggle('active');
+
+        menuToggle.textContent = isActive ? '✕' : '☰';
+        menuToggle.setAttribute('aria-expanded', isActive);
     });
-});
 
-// Demo contact form
+    // Close menu when clicking a link
+    navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+
+            menuToggle.textContent = '☰';
+            menuToggle.setAttribute('aria-expanded', 'false');
+        });
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (event) => {
+        if (
+            !navbar.contains(event.target) &&
+            navLinks.classList.contains('active')
+        ) {
+            navLinks.classList.remove('active');
+            menuToggle.textContent = '☰';
+            menuToggle.setAttribute('aria-expanded', 'false');
+        }
+    });
+
+    // Close menu when resizing to desktop
+    window.addEventListener('resize', () => {
+        if (window.innerWidth > 768) {
+            navLinks.classList.remove('active');
+            menuToggle.textContent = '☰';
+            menuToggle.setAttribute('aria-expanded', 'false');
+        }
+    });
+}
+
+
+// ================================
+// CONTACT FORM
+// ================================
+
 const contactForm = document.getElementById('contactForm');
 
 if (contactForm) {
