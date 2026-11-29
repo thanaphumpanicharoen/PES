@@ -1,0 +1,302 @@
+
+/* =================================
+   ABOUT PAGE
+================================= */
+
+.about-hero {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+    background: url('images/about/bgpic.png') center center / cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 19, 38, 0.55);
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+    max-width: 700px;
+    padding-top: 65px;
+}
+
+.about-hero-content span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #8dccff;
+}
+
+.about-hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.about-hero-content p {
+    font-size: 19px;
+    font-weight: 300;
+    line-height: 1.8;
+    color: #e1eaf2;
+}
+
+
+/* =================================
+   COMPANY INTRO
+================================= */
+
+.about-intro {
+    position: relative;
+    min-height: 590px;
+
+    background: url('images/about/whoweare.png')
+        left center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.about-container {
+    width: min(1180px, 90%);
+    margin: auto;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+/* TEXT BACKGROUND BOX */
+
+.about-text {
+    width: 52%;
+    color: #ffffff;
+
+    background: rgba(4, 19, 38, 0.85);
+    padding: 35px 40px;
+    border-radius: 8px;
+
+    border-left: 4px solid #0876c9;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.about-section-label {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #8dccff;
+    margin-bottom: 15px;
+}
+
+.about-text h2 {
+    font-size: 28px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #d9e5f0;
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   EXPERIENCE
+================================= */
+
+.about-experience {
+    background: #071d38;
+    color: #ffffff;
+    padding: 65px 0;
+}
+
+.experience-container {
+    width: min(1180px, 90%);
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.experience-number {
+    min-width: 230px;
+    border-right: 1px solid rgba(255, 255, 255, 0.25);
+    padding-right: 55px;
+}
+
+.experience-number h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 65px;
+    font-weight: 700;
+    color: #58b6ff;
+}
+
+.experience-number span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c4d9ed;
+}
+
+.experience-text h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.experience-text p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #c4d0dd;
+    max-width: 650px;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .about-intro {
+    background: url('images/about/whoweare.png')
+        20% center / cover no-repeat;
+}
+
+    .about-text {
+        width: 58%;
+        padding: 30px;
+    }
+
+    .experience-container {
+        gap: 45px;
+    }
+}
+
+
+/* TABLET & MOBILE */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        min-height: 400px;
+        padding: 0 7%;
+        background-position: center;
+    }
+
+    .about-hero-content {
+        padding-top: 65px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 42px;
+    }
+
+    .about-hero-content p {
+        font-size: 16px;
+    }
+
+    .about-intro {
+        min-height: auto;
+        padding: 65px 0;
+
+        background: url('images/about/whoweare.png')
+            center center / cover no-repeat;
+    }
+
+    .about-container {
+        width: 88%;
+        justify-content: center;
+    }
+
+    .about-text {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .about-section-label {
+        font-size: 9px;
+    }
+
+    .about-text h2 {
+        font-size: 24px;
+    }
+
+    .about-text p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .about-experience {
+        padding: 50px 0;
+    }
+
+    .experience-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .experience-number {
+        min-width: auto;
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+        padding: 0 0 25px;
+    }
+
+    .experience-number h2 {
+        font-size: 52px;
+    }
+
+    .experience-text h3 {
+        font-size: 22px;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .about-hero-content h1 {
+        font-size: 34px;
+    }
+
+    .about-hero-content span {
+        font-size: 10px;
+    }
+
+    .about-text {
+        padding: 22px;
+    }
+
+    .about-text h2 {
+        font-size: 22px;
+    }
+
+    .about-text p {
+        font-size: 12px;
+    }
+
+    .experience-number h2 {
+        font-size: 45px;
+    }
+}
