@@ -1,0 +1,352 @@
+
+/* =================================
+   CLIENTS PAGE
+================================= */
+
+.clients-hero {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+
+    background:
+        url('images/clients/clients-bg.jpg')
+        center center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.clients-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 19, 38, 0.58);
+}
+
+.clients-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    color: #ffffff;
+    padding-top: 65px;
+}
+
+.clients-hero-content span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #8dccff;
+}
+
+.clients-hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.clients-hero-content p {
+    font-family: 'Kanit', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.8;
+    color: #e1eaf2;
+}
+
+
+/* =================================
+   CLIENT INTRO
+================================= */
+
+.clients-intro {
+    background: #ffffff;
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.clients-intro-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.clients-intro-container > span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #0876c9;
+}
+
+.clients-intro h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #071d38;
+    margin: 15px 0;
+}
+
+.clients-intro p {
+    font-family: 'Kanit', sans-serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #718096;
+}
+
+
+/* =================================
+   CLIENTS SECTION
+================================= */
+
+.clients-section {
+    background: #f4f7fb;
+    padding: 85px 0 100px;
+}
+
+.clients-container {
+    width: min(1180px, 90%);
+    margin: auto;
+}
+
+.clients-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.clients-heading span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #0876c9;
+}
+
+.clients-heading h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #071d38;
+    margin: 12px 0;
+}
+
+.clients-heading p {
+    font-family: 'Kanit', sans-serif;
+    font-size: 15px;
+    color: #718096;
+}
+
+
+/* =================================
+   CLIENT GRID
+================================= */
+
+.clients-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.client-card {
+    min-height: 190px;
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    background: #ffffff;
+    border: 1px solid #e5ebf2;
+
+    transition: all 0.35s ease;
+}
+
+.client-card:hover {
+    transform: translateY(-6px);
+    border-color: #8dccff;
+    box-shadow: 0 12px 30px rgba(7, 29, 56, 0.09);
+}
+
+
+/* LOGO PLACEHOLDER */
+
+.client-logo-placeholder {
+    width: 100%;
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f4f7fb;
+    color: #9aaabd;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.client-card > span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #718096;
+}
+
+
+/* =================================
+   CLIENT CTA
+================================= */
+
+.clients-cta {
+    background: #071d38;
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.clients-cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.clients-cta-content > span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #58b6ff;
+}
+
+.clients-cta h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 15px 0;
+}
+
+.clients-cta p {
+    font-family: 'Kanit', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #c4d0dd;
+    margin-bottom: 28px;
+}
+
+.clients-cta a {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 13px 27px;
+
+    background: #0876c9;
+    color: #ffffff;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.clients-cta a:hover {
+    background: #58b6ff;
+}
+
+.clients-cta a span {
+    font-size: 18px;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .clients-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .clients-hero {
+        min-height: 400px;
+        padding: 0 7%;
+        background-position: center;
+    }
+
+    .clients-hero-content {
+        padding-top: 65px;
+    }
+
+    .clients-hero-content h1 {
+        font-size: 42px;
+    }
+
+    .clients-hero-content p {
+        font-size: 16px;
+    }
+
+    .clients-intro {
+        padding: 60px 7%;
+    }
+
+    .clients-intro h2 {
+        font-size: 27px;
+    }
+
+    .clients-section {
+        padding: 65px 0 75px;
+    }
+
+    .clients-heading h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+@media (max-width: 540px) {
+
+    .clients-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .client-card {
+        min-height: 160px;
+    }
+
+    .clients-cta {
+        padding: 65px 7%;
+    }
+
+    .clients-cta h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .clients-hero-content h1 {
+        font-size: 34px;
+    }
+
+    .clients-hero-content span {
+        font-size: 10px;
+    }
+
+}
