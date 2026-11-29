@@ -78,7 +78,7 @@
 .services-list {
     width: 100%;
     padding: 90px 7% 100px;
-    background: #ffffff;
+    background: #071d38;
 }
 
 .services-heading {
@@ -96,7 +96,7 @@
 .services-heading h2 {
     font-size: 35px;
     font-weight: 600;
-    color: #071d38;
+    color: #ffffff;
     margin: 12px 0;
 }
 
@@ -152,7 +152,7 @@
     font-size: 27px;
     font-weight: 700;
     line-height: 1.4;
-    color: #071d38;
+    color: #ffffff;
     margin-top: 12px;
 }
 
@@ -190,7 +190,7 @@
 .service-detail h3 {
     font-size: 21px;
     font-weight: 600;
-    color: #071d38;
+    color: #ffffff;
     margin-bottom: 12px;
 }
 
