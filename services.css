@@ -72,6 +72,7 @@
 
 
 
+
 /* =================================
    SERVICES SECTION
 ================================= */
@@ -79,7 +80,7 @@
 .services-list {
     width: 100%;
     padding: 90px 7% 100px;
-    background: #071d38;
+    background: #ffffff;
 }
 
 
@@ -95,21 +96,21 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
-    color: #58b6ff;
+    color: #0876c9;
     margin-bottom: 12px;
 }
 
 .services-heading h2 {
     font-size: 36px;
     font-weight: 600;
-    color: #ffffff;
+    color: #071d38;
     margin: 10px 0 15px;
 }
 
 .services-heading p {
     font-size: 15px;
     line-height: 1.8;
-    color: #b8c9dc;
+    color: #68798b;
 }
 
 
@@ -128,17 +129,17 @@
     padding: 35px 20px;
     gap: 15px;
 
-    border-top: 1px solid rgba(255,255,255,0.15);
+    border-top: 1px solid #e5eaf0;
 
     transition: all 0.35s ease;
 }
 
 .service-row:last-child {
-    border-bottom: 1px solid rgba(255,255,255,0.15);
+    border-bottom: 1px solid #e5eaf0;
 }
 
 .service-row:hover {
-    background: rgba(255,255,255,0.06);
+    background: #f5f9fd;
 }
 
 
@@ -153,7 +154,7 @@
 .service-name span {
     font-size: 12px;
     font-weight: 700;
-    color: #58b6ff;
+    color: #0876c9;
     letter-spacing: 2px;
 }
 
@@ -161,13 +162,13 @@
     font-size: 27px;
     font-weight: 600;
     line-height: 1.5;
-    color: #ffffff;
+    color: #071d38;
     margin-top: 12px;
     transition: color 0.3s ease;
 }
 
 .service-row:hover .service-name h2 {
-    color: #8dccff;
+    color: #0876c9;
 }
 
 
@@ -212,14 +213,14 @@
     font-size: 21px;
     font-weight: 600;
     line-height: 1.5;
-    color: #ffffff;
+    color: #071d38;
     margin-bottom: 12px;
 }
 
 .service-detail p {
     font-size: 14px;
     line-height: 1.9;
-    color: #b8c9dc;
+    color: #68798b;
     margin-bottom: 22px;
 }
 
@@ -235,10 +236,10 @@
 
     padding: 11px 23px;
 
-    border: 1px solid #58b6ff;
+    border: 1px solid #0876c9;
     border-radius: 3px;
 
-    color: #8dccff;
+    color: #0876c9;
 
     font-size: 12px;
     font-weight: 700;

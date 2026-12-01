@@ -414,3 +414,119 @@
     }
 
 }
+
+/* =================================
+   PROJECTS FONT SYSTEM
+================================= */
+
+/* DEFAULT FONT */
+.projects-intro,
+.projects-section,
+.projects-cta {
+    font-family: 'Kanit', sans-serif;
+}
+
+/* ENGLISH TEXT - MONTSERRAT */
+.projects-hero-content span,
+.projects-hero-content h1,
+.projects-label,
+.projects-heading span,
+.projects-heading h2,
+.project-category,
+.project-number,
+.projects-cta-content > span,
+.projects-cta-content a {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* THAI TEXT - KANIT */
+.projects-hero-content p,
+.projects-intro-container h2,
+.projects-intro-container p,
+.projects-heading p,
+.project-info h3,
+.project-info p,
+.projects-cta-content h2,
+.projects-cta-content p {
+    font-family: 'Kanit', sans-serif;
+}
+
+
+/* =================================
+   FONT WEIGHT & SPACING
+================================= */
+
+/* HERO */
+.projects-hero-content h1 {
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.projects-hero-content p {
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+/* INTRO */
+.projects-intro-container h2 {
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.projects-intro-container p {
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+/* SECTION HEADING */
+.projects-heading h2 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.projects-heading p {
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+/* PROJECT CATEGORY */
+.project-category {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* PROJECT TITLE */
+.project-info h3 {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/* PROJECT DESCRIPTION */
+.project-info p {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+/* PROJECT NUMBER */
+.project-number {
+    font-weight: 700;
+}
+
+/* CTA */
+.projects-cta-content h2 {
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.projects-cta-content p {
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+.projects-cta-content a {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
