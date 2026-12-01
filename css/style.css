@@ -66,13 +66,13 @@ a {
 .logo {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 32px;
     color: white;
 }
 
 .logo img {
-    width: 48px;
-    height: 48px;
+    width: 58px;
+    height: 58px;
     object-fit: contain;
 }
 
@@ -155,13 +155,17 @@ a {
     margin-bottom: 25px;
 }
 
+.hero-logo {
+    margin-bottom: 15px;
+}
+
 .hero-logo img {
-    width: 600px;
-    max-width: 100%;
+    width: 420px;
+    max-width: 85%;
     height: auto;
     display: block;
     object-fit: contain;
-    margin-left: -40px;
+    margin-left: -20px;
 }
 
 .hero p {
@@ -495,6 +499,12 @@ footer {
     .footer-content {
         flex-direction: column;
     }
+
+    .hero-logo img {
+    width: 300px;
+    max-width: 90%;
+    margin-left: -10px;
+}
 }
 
 
