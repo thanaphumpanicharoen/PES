@@ -3,13 +3,16 @@
    CONTACT PAGE
 ================================= */
 
+
+/* CONTACT HERO */
+
 .contact-hero {
     position: relative;
     width: 100%;
     min-height: 420px;
 
     background:
-        linear-gradient(rgba(4, 19, 38, 0.65), rgba(4, 19, 38, 0.65)),
+        linear-gradient(rgba(4, 19, 38, 0.75), rgba(4, 19, 38, 0.75)),
         linear-gradient(120deg, #071d38, #123e65);
 
     display: flex;
@@ -20,7 +23,7 @@
 .contact-hero-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(4, 19, 38, 0.15);
+    background: rgba(4, 19, 38, 0.12);
 }
 
 .contact-hero-content {
@@ -61,59 +64,94 @@
 
 .contact-section {
     background: #f4f7fa;
-    padding: 100px 0;
+    padding: 100px 7%;
     font-family: 'Kanit', sans-serif;
 }
 
-.contact-container {
-    width: min(1180px, 90%);
-    margin: auto;
-
-    display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-    gap: 65px;
-    align-items: start;
+.contact-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
 }
 
-
-/* CONTACT INFO */
-
-.contact-info {
-    padding-top: 15px;
-}
-
-.section-label {
+.contact-heading > span {
     font-family: 'Montserrat', sans-serif;
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 2.5px;
+    letter-spacing: 3px;
     color: #0876c9;
 }
 
-.contact-info h2 {
-    font-size: 35px;
+.contact-heading h2 {
+    font-size: 36px;
     font-weight: 600;
-    line-height: 1.4;
     color: #071d38;
-    margin: 18px 0;
+    margin: 12px 0;
 }
 
-.contact-description {
+.contact-heading p {
     font-size: 15px;
-    line-height: 1.9;
+    font-weight: 300;
+    line-height: 1.8;
     color: #718096;
-    margin-bottom: 40px;
 }
 
-.contact-detail {
+
+/* CONTACT CARDS */
+
+.contact-container {
+    width: min(1150px, 100%);
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    position: relative;
+    min-height: 310px;
+
     display: flex;
-    align-items: flex-start;
-    gap: 20px;
-    margin-bottom: 30px;
+    flex-direction: column;
+
+    padding: 32px;
+
+    background: #ffffff;
+    border: 1px solid #e4ebf1;
+
+    text-decoration: none;
+    color: inherit;
+
+    transition: 0.35s ease;
 }
 
-.contact-icon {
-    min-width: 48px;
+.contact-card:hover {
+    transform: translateY(-8px);
+    border-color: #0876c9;
+    box-shadow: 0 18px 40px rgba(7, 29, 56, 0.10);
+}
+
+
+/* CARD TOP */
+
+.contact-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.contact-card-top > span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #a0aec0;
+    letter-spacing: 2px;
+}
+
+.contact-symbol {
+    width: 48px;
     height: 48px;
 
     display: flex;
@@ -121,136 +159,82 @@
     justify-content: center;
 
     background: #071d38;
-    color: #58b6ff;
+    color: #ffffff;
 
-    font-family: 'Montserrat', sans-serif;
-    font-size: 13px;
+    font-family: Arial, sans-serif;
+    font-size: 29px;
     font-weight: 700;
 }
 
-.contact-detail h3 {
-    color: #071d38;
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 5px;
-}
-
-.contact-detail p {
-    color: #718096;
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-
-/* =================================
-   CONTACT FORM
-================================= */
-
-.contact-form-wrapper {
-    background: #ffffff;
-    padding: 45px;
-    box-shadow: 0 10px 40px rgba(7, 29, 56, 0.07);
-    border-top: 4px solid #0876c9;
-}
-
-.form-heading {
-    margin-bottom: 30px;
-}
-
-.form-heading span {
+.line-symbol,
+.phone-symbol {
     font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+/* CARD CONTENT */
+
+.contact-card-content {
+    flex: 1;
+}
+
+.contact-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
     font-weight: 700;
     letter-spacing: 2px;
     color: #0876c9;
 }
 
-.form-heading h2 {
-    font-size: 30px;
-    font-weight: 600;
+.contact-card-content h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
     color: #071d38;
     margin: 10px 0;
 }
 
-.form-heading p {
+.contact-card-content p {
     font-size: 14px;
+    font-weight: 300;
+    line-height: 1.8;
     color: #718096;
 }
 
-.form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-}
 
-.form-group {
+/* CARD LINK */
+
+.contact-card-link {
     display: flex;
-    flex-direction: column;
-    margin-bottom: 22px;
-}
-
-.form-group label {
-    font-size: 14px;
-    font-weight: 500;
-    color: #071d38;
-    margin-bottom: 9px;
-}
-
-.form-group input,
-.form-group textarea {
-    width: 100%;
-    padding: 14px 16px;
-
-    border: 1px solid #dce5ed;
-    background: #f9fbfd;
-
-    font-family: 'Kanit', sans-serif;
-    font-size: 14px;
-    color: #071d38;
-
-    outline: none;
-    transition: 0.3s ease;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-    border-color: #0876c9;
-    background: #ffffff;
-    box-shadow: 0 0 0 3px rgba(8, 118, 201, 0.08);
-}
-
-.form-group textarea {
-    resize: vertical;
-    min-height: 140px;
-}
-
-.contact-submit {
-    display: inline-flex;
+    justify-content: space-between;
     align-items: center;
-    gap: 25px;
 
-    padding: 15px 28px;
+    padding-top: 22px;
+    margin-top: 25px;
 
-    background: #071d38;
-    border: none;
-    color: #ffffff;
+    border-top: 1px solid #e8edf2;
 
     font-family: 'Montserrat', sans-serif;
-    font-size: 12px;
+    font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
+    color: #0876c9;
+}
 
-    cursor: pointer;
+.contact-card-link span:last-child {
+    font-size: 19px;
     transition: 0.3s ease;
 }
 
-.contact-submit span {
-    font-size: 18px;
+.contact-card:hover .contact-card-link span:last-child {
+    transform: translate(4px, -4px);
 }
 
-.contact-submit:hover {
-    background: #0876c9;
-    transform: translateY(-3px);
+.phone-number {
+    font-size: 12px;
+    letter-spacing: 0.5px;
 }
 
 
@@ -259,11 +243,11 @@
 ================================= */
 
 .contact-cta {
-    padding: 75px 7%;
+    padding: 85px 7%;
     text-align: center;
 
     background:
-        linear-gradient(rgba(4, 19, 38, 0.88), rgba(4, 19, 38, 0.88)),
+        linear-gradient(rgba(4, 19, 38, 0.90), rgba(4, 19, 38, 0.90)),
         linear-gradient(120deg, #071d38, #123e65);
 }
 
@@ -281,15 +265,19 @@
 }
 
 .contact-cta-content h2 {
+    font-family: 'Montserrat', sans-serif;
     font-size: 32px;
-    font-weight: 600;
+    font-weight: 700;
     color: #ffffff;
-    margin: 15px 0;
+    margin: 18px 0;
 }
 
 .contact-cta-content p {
+    font-family: 'Kanit', sans-serif;
     font-size: 15px;
+    font-weight: 300;
     color: #c4d0dd;
+    line-height: 1.8;
 }
 
 
@@ -300,15 +288,11 @@
 @media (max-width: 900px) {
 
     .contact-container {
-        gap: 35px;
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .contact-form-wrapper {
-        padding: 30px;
-    }
-
-    .contact-info h2 {
-        font-size: 29px;
+    .contact-card:last-child {
+        grid-column: 1 / -1;
     }
 
 }
@@ -329,25 +313,25 @@
     }
 
     .contact-section {
-        padding: 65px 0;
+        padding: 70px 6%;
+    }
+
+    .contact-heading h2 {
+        font-size: 29px;
     }
 
     .contact-container {
         grid-template-columns: 1fr;
-        gap: 45px;
+        gap: 18px;
     }
 
-    .contact-info h2 {
-        font-size: 28px;
+    .contact-card:last-child {
+        grid-column: auto;
     }
 
-    .contact-form-wrapper {
-        padding: 30px 22px;
-    }
-
-    .form-row {
-        grid-template-columns: 1fr;
-        gap: 0;
+    .contact-card {
+        min-height: 270px;
+        padding: 28px;
     }
 
     .contact-cta-content h2 {
@@ -362,11 +346,12 @@
         font-size: 34px;
     }
 
-    .contact-form-wrapper {
-        padding: 25px 18px;
+    .contact-card {
+        min-height: 260px;
+        padding: 25px;
     }
 
-    .form-heading h2 {
+    .contact-heading h2 {
         font-size: 26px;
     }
 
